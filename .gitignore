@@ -1,0 +1,14 @@
+# Compiled Java bytecode
+*.class
+
+# Local study notes, PDFs & HTML tracker
+notes/
+*.pdf
+PayCore_Quest_Roadmap.html
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
