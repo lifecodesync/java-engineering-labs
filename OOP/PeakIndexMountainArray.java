@@ -1,0 +1,14 @@
+class PeakIndexMountainArray {
+    static int peakIndex(int[] arr) {
+        int l = 0, r = arr.length - 1;
+        while (l < r) {
+            int mid = l + (r - l) / 2;
+            if (arr[mid] < arr[mid + 1]) l = mid + 1; else r = mid;
+        }
+        return l;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(peakIndex(new int[]{0, 2, 5, 3, 1}));
+    }
+}
